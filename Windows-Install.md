@@ -6,4 +6,7 @@ Required Software:
 2. pycairo: install pycairo via corresponding .whl here: http://www.lfd.uci.edu/~gohlke/pythonlibs/#pycairo
   1. then use pip install <filename>.whl to install pycairo
   2. Open Python and then ```import cairo``` to test
-3. Install osgeo4w : http://trac.osgeo.org/osgeo4w/wiki 
+3. Install osgeo from http://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal 
+  1. pip install <filename>.whl
+
+Now stuck: import fcntl is a stdlib module only available on *nix
