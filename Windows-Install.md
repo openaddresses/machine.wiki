@@ -9,4 +9,6 @@ Required Software:
 3. Install osgeo from http://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal 
   1. pip install <filename>.whl
 
-Now stuck: import fcntl is a stdlib module only available on *nix
+Current Status:
+
+Tests failing: https://gist.github.com/slibby/efa7899d61f4aaaaa91e 
